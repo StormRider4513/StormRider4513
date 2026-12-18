@@ -4,5 +4,5 @@ Sou formada em **Análise e Desenvolvimento de Sistemas (ADS)** e atuo com **des
 #### 🛠️ Tecnologias e foco atual 
 - **Front-End:** HTML5, CSS3 e JavaScript 
 - **Entregas:** Landing pages, sites institucionais, adaptação responsiva e ajustes de interface
-- **Base acadêmica:** Experiência prévia em projetos com C#, Swift e C++ - além de criar jogos 2D com \*\*Unity\*\* nas horas vagas 🎮
+- **Base acadêmica:** Experiência prévia em projetos com C#, Swift e C++ - além de criar jogos 2D com **Unity** nas horas vagas 🎮
 - **LinkedIn:** [Ana Clara Pereira](https://www.linkedin.com/in/ana-clara-cândido-pereira-b9187b434)
