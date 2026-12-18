@@ -4,4 +4,4 @@ Sou formada em **Análise e Desenvolvimento de Sistemas (ADS)** e atuo com **des
 - **Front-End:** HTML5, CSS3 e JavaScript 
 - **Entregas:** Landing pages, sites institucionais, adaptação responsiva e ajustes de interface
 - **Base acadêmica:** Experiência prévia em projetos com C#, Swift e C++
-- **LinkedIn:** www.linkedin.com/in/ana-clara-cândido-pereira-b9187b434
+- **LinkedIn:** [Ana Clara Pereira](https://www.linkedin.com/in/ana-clara-cândido-pereira-b9187b434)
